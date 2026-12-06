@@ -1,0 +1,48 @@
+{
+  "mode": "send",
+  "day": "2026-12-05",
+  "ranAt": "2026-12-06T01:35:58.446Z",
+  "logEnabled": true,
+  "location": "Reem Mall Shop",
+  "ordersScanned": 2,
+  "rows": [
+    {
+      "transaction_id": "1142",
+      "created_at": "2026-12-05T16:55:09+04:00",
+      "turnover": 237.14,
+      "discount": 0,
+      "vat": 11.86,
+      "transactions": 1,
+      "items": 1,
+      "currency_code": "AED",
+      "category": ""
+    }
+  ],
+  "skipped": [],
+  "excluded": [],
+  "toClear": [],
+  "totals": {
+    "invoices": 1,
+    "refunds": 0,
+    "turnover": 237.14,
+    "discount": 0,
+    "net": 237.14,
+    "vat": 11.86,
+    "items": 1
+  },
+  "responses": [
+    {
+      "accepted": 1,
+      "results": [
+        {
+          "transaction_id": "1142",
+          "action": "created"
+        }
+      ]
+    }
+  ],
+  "accepted": 1,
+  "ordersRecorded": 1,
+  "logged": true,
+  "status": "sent"
+}
