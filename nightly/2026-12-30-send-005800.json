@@ -1,0 +1,108 @@
+{
+  "mode": "send",
+  "day": "2026-12-30",
+  "ranAt": "2026-12-31T00:57:57.108Z",
+  "logEnabled": true,
+  "location": "Reem Mall Shop",
+  "ordersScanned": 8,
+  "rows": [
+    {
+      "transaction_id": "1155",
+      "created_at": "2026-12-30T13:11:09+04:00",
+      "turnover": 185.71,
+      "discount": -18.57,
+      "vat": 8.36,
+      "transactions": 1,
+      "items": 1,
+      "currency_code": "AED",
+      "category": ""
+    },
+    {
+      "transaction_id": "1156",
+      "created_at": "2026-12-30T15:02:42+04:00",
+      "turnover": 376.19,
+      "discount": 0,
+      "vat": 18.81,
+      "transactions": 1,
+      "items": 1,
+      "currency_code": "AED",
+      "category": ""
+    },
+    {
+      "transaction_id": "1160",
+      "created_at": "2026-12-30T21:03:54+04:00",
+      "turnover": 1144.76,
+      "discount": -343.43,
+      "vat": 40.07,
+      "transactions": 1,
+      "items": 4,
+      "currency_code": "AED",
+      "category": ""
+    },
+    {
+      "transaction_id": "1161",
+      "created_at": "2026-12-30T21:12:49+04:00",
+      "turnover": 142.86,
+      "discount": 0,
+      "vat": 7.14,
+      "transactions": 1,
+      "items": 2,
+      "currency_code": "AED",
+      "category": ""
+    },
+    {
+      "transaction_id": "1162",
+      "created_at": "2026-12-30T22:26:58+04:00",
+      "turnover": 257.14,
+      "discount": -77.14,
+      "vat": 9,
+      "transactions": 1,
+      "items": 2,
+      "currency_code": "AED",
+      "category": ""
+    }
+  ],
+  "skipped": [],
+  "excluded": [],
+  "toClear": [],
+  "totals": {
+    "invoices": 5,
+    "refunds": 0,
+    "turnover": 2106.66,
+    "discount": -439.14,
+    "net": 1667.52,
+    "vat": 83.38,
+    "items": 10
+  },
+  "responses": [
+    {
+      "accepted": 5,
+      "results": [
+        {
+          "transaction_id": "1155",
+          "action": "created"
+        },
+        {
+          "transaction_id": "1156",
+          "action": "created"
+        },
+        {
+          "transaction_id": "1160",
+          "action": "created"
+        },
+        {
+          "transaction_id": "1161",
+          "action": "created"
+        },
+        {
+          "transaction_id": "1162",
+          "action": "created"
+        }
+      ]
+    }
+  ],
+  "accepted": 5,
+  "ordersRecorded": 5,
+  "logged": true,
+  "status": "sent"
+}
